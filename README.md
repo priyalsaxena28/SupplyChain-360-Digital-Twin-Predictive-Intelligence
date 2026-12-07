@@ -128,11 +128,39 @@ It demonstrates an end-to-end approach to solving practical supply chain problem
 **Project:** SupplyChain 360 — Digital Twin & Predictive Intelligence  
 **Domain:** Supply Chain Analytics | Predictive Analytics | Business Intelligence  
 **Tools:** Python | PostgreSQL | Scikit-learn | Power BI
-
 ## 🚀 Live Demo
 
-**SupplyChain 360 – Late Delivery Risk Prediction**
+**SupplyChain 360 – Digital Twin & Predictive Intelligence**
 
-[Launch Live Application](https://supplychain-360-digital-twin-predictive-intelligence-ptkkn2kez.streamlit.app/)
+[🌐 Launch Live Application](https://supplychain-360-digital-twin-predictive-intelligence-ptkkn2kez.streamlit.app/)
 
-The application allows users to upload order data in CSV format, generate late delivery risk predictions using a trained Random Forest model, and download prediction results.
+Explore the deployed application featuring:
+
+### 📊 Power BI Dashboard
+- Six-page Supply Chain Analytics Dashboard
+- Execution Overview
+- Inventory Intelligence
+- Replenishment Planning
+- Business Risk Analysis
+- Management Recommendations
+- Conclusion & Business Insights
+- Dashboard PDF preview and download
+
+### 🤖 Late Delivery Risk Prediction
+- Upload order data in CSV format
+- Random Forest-based late delivery risk prediction
+- High Risk and Low Risk classification
+- Prediction results and summary metrics
+- Downloadable prediction output
+
+### 🛠️ Deployment & Technology
+- Python
+- Pandas, NumPy
+- Scikit-learn
+- Random Forest
+- Streamlit
+- Power BI
+- GitHub
+- Streamlit Community Cloud
+
+**Note:** The Power BI dashboard is provided as a PDF preview/download. ML predictions are generated through the deployed Streamlit application.
