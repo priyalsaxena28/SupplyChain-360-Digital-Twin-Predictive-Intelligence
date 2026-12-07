@@ -95,7 +95,7 @@ st.header("📊 SupplyChain 360 – Power BI Dashboard")
 
 st.write("Explore the complete six-page supply chain analytics report.")
 
-with open("dashboard.pdf", "rb") as pdf_file:
+with open("dashboards.pdf", "rb") as pdf_file:
     pdf_bytes = pdf_file.read()
 
 st.download_button(
