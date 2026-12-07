@@ -128,3 +128,11 @@ It demonstrates an end-to-end approach to solving practical supply chain problem
 **Project:** SupplyChain 360 — Digital Twin & Predictive Intelligence  
 **Domain:** Supply Chain Analytics | Predictive Analytics | Business Intelligence  
 **Tools:** Python | PostgreSQL | Scikit-learn | Power BI
+
+## 🚀 Live Demo
+
+**SupplyChain 360 – Late Delivery Risk Prediction**
+
+[Launch Live Application](https://supplychain-360-digital-twin-predictive-intelligence-ptkkn2kez.streamlit.app/)
+
+The application allows users to upload order data in CSV format, generate late delivery risk predictions using a trained Random Forest model, and download prediction results.
