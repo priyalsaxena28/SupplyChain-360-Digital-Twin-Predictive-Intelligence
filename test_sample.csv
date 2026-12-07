@@ -1,0 +1,2 @@
+Order_Day,Order_Weekday,Order_Is_Weekend,Order_Quarter,Order_Week,Scheduled_Shipping_Days,Order_Value,Total_Discount,Discount_Ratio,Revenue_Per_Quantity,Order Item Quantity,Order Item Product Price,Shipping Mode,Market,Order Region,Category Name,Customer Segment,Department Name,Order Country,Order State,Order City,Product Name
+15,2,0,2,20,4,150.0,10.0,0.067,50.0,3,50.0,Standard Class,USCA,West of USA,Sporting Goods,Consumer,Fan Shop,United States,California,Los Angeles,Test Product
