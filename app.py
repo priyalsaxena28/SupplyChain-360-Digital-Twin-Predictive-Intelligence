@@ -1,7 +1,7 @@
-
 import streamlit as st
 import pandas as pd
 import joblib
+import base64
 from pathlib import Path
 
 st.set_page_config(
@@ -89,3 +89,28 @@ if uploaded_file is not None:
 
     except Exception as e:
         st.error(f"Prediction failed: {e}")
+st.divider()
+
+st.header("📊 SupplyChain 360 – Power BI Dashboard")
+
+st.write("Explore the complete six-page supply chain analytics report.")
+
+with open("dashboard.pdf", "rb") as pdf_file:
+    pdf_bytes = pdf_file.read()
+
+st.download_button(
+    label="📥 Download Power BI Dashboard",
+    data=pdf_bytes,
+    file_name="SupplyChain_360_Dashboard.pdf",
+    mime="application/pdf"
+)
+
+import base64
+
+pdf_base64 = base64.b64encode(pdf_bytes).decode("utf-8")
+
+st.markdown(
+    f'<iframe src="data:application/pdf;base64,{pdf_base64}" '
+    'width="100%" height="800" type="application/pdf"></iframe>',
+    unsafe_allow_html=True
+)
