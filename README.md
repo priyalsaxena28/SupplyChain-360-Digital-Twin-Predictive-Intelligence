@@ -145,6 +145,13 @@ Explore the deployed application featuring:
 - Management Recommendations
 - Conclusion & Business Insights
 - Dashboard PDF preview and download
+📄 Power BI Dashboard – PDF Preview
+
+Explore the complete six-page SupplyChain 360 dashboard.
+
+###📥 View / Download SupplyChain 360 Dashboard (PDF)###(https://github.com/priyalsaxena28/SupplyChain-360-Digital-Twin-Predictive-Intelligence/blob/main/dashboards.pdf)
+
+The PDF provides a static preview of the Power BI dashboard and its key supply chain insights.
 
 ### 🤖 Late Delivery Risk Prediction
 - Upload order data in CSV format
